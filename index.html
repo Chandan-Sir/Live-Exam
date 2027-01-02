@@ -104,11 +104,6 @@ const questions = [
 {q:"Which statement about constructors is correct?",o:["A constructor must have a return type.","A constructor name must be the same as its class name.","A constructor is called using the dot operator.","A constructor must be declared static."],a:1,e:"A constructor has the same name as its class and has no return type, not even void."}
 ];
 
-// Correct two arithmetic-keyed questions and keep explanations consistent.
-questions[0].o = ["6","9","10","11"]; questions[0].a = 0;
-questions[4].o = ["16","17","18","19"]; questions[4].a = 1; questions[4].e = "In Java, compound assignment evaluates the left operand once and uses its original value: n starts at 5. The RHS is n++ (5) + ++n (7) = 12; 5 + 12 = 17.";
-questions[8].o = ["11","12","13","14"]; questions[8].a = 0; questions[8].e = "x++ contributes 3, then x becomes 4. ++x makes x 5 and contributes 5. Result = 3×2 + 5 = 11.";
-
 let current=0, answers=Array(questions.length).fill(null), started=false, remaining=25*60, interval=null, submitted=false;
 const $=id=>document.getElementById(id);
 async function startTest(){
